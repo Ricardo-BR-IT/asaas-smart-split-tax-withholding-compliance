@@ -1,0 +1,29 @@
+{
+  "slug": "asaas-smart-split-tax-withholding-compliance",
+  "name": "Asaas Smart-Split Tax & Withholding Compliance Engine",
+  "platform": "asaas",
+  "niche": "Asaas & Flapp Store (flappstore.asaas.com) • B2B FinOps & Tax Automation",
+  "pitch_summary": "Automates the complex calculation and real-time withholding of ISS, IRRF, CSLL, PIS, and COFINS on split payments, ensuring net-margin accuracy and preventing tax-liability leakage during Asaas payout cycles. Eliminates manual reconciliation errors by injecting precise tax-deducted net values directly into the Asaas API v3 split-payment payload.",
+  "price_display": "R$ 249,90/mês",
+  "actions": [
+    "calculate_withholding_tax_liability",
+    "execute_compliant_split_payout",
+    "generate_tax_reconciliation_report"
+  ],
+  "sample_payload": {
+    "gross_transaction_value": 1500.0,
+    "service_tax_rate_iss": 0.05,
+    "withholding_federal_rate": 0.0465,
+    "split_recipient_id": "cus_000123456789",
+    "apply_pro_rata_interest": true,
+    "enable_automatic_nfe_issuance": true,
+    "currency": "BRL"
+  },
+  "scopes": [
+    "payments.write",
+    "transfers.write",
+    "customers.read",
+    "invoices.read"
+  ],
+  "payment_url": "https://buy.stripe.com/bJe28t53XbSq2pS33R9N104"
+}
